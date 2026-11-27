@@ -1,0 +1,48 @@
+export const experience = [
+  {
+    id: 'logicive-founder',
+    company: 'Logicive',
+    role: 'Founder & CEO | AI-Native Full-Stack Product Engineer',
+    period: 'May 2026 – Present',
+    location: 'Pakistan',
+    type: 'primary' as const,
+    description:
+      'Building Logicive\'s software products and leading end-to-end product development using AI-native engineering workflows.',
+    responsibilities: [
+      'Convert product requirements and ideas into functional software applications',
+      'Design and implement frontend user interfaces',
+      'Develop backend functionality and database workflows',
+      'Integrate REST APIs and third-party services',
+      'Work across mobile applications and web-based SaaS platforms',
+      'Use multiple AI models and coding agents for development',
+      'Review and debug AI-generated code',
+      'Identify and resolve application bugs',
+      'Perform testing and improve existing implementations',
+      'Handle cloud deployment and production delivery',
+      'Plan product architecture and future feature development',
+      'Independently manage product development from planning to deployment',
+    ],
+    highlight: 'Bankey Jobs — Live in Production on Google Play Store',
+    tags: ['Flutter', 'Next.js', 'TypeScript', 'MongoDB', 'Supabase', 'Firebase', 'AI-Native Workflows'],
+  },
+  {
+    id: 'social-media',
+    company: 'Logicive · Trendtrail · Zaytun Organics',
+    role: 'Social Media Marketing Specialist',
+    period: 'Previous Experience',
+    location: 'Pakistan',
+    type: 'secondary' as const,
+    description:
+      'Digital marketing, advertising and growth strategy across multiple brands and platforms.',
+    responsibilities: [
+      'Social media strategy and execution',
+      'Meta and TikTok advertising campaigns',
+      'Content planning and creation',
+      'Campaign optimization and performance analytics',
+      'Audience research and targeting',
+      'Marketing automation',
+      'Growth strategy development',
+    ],
+    tags: ['Meta Ads', 'TikTok Ads', 'Content Strategy', 'Analytics', 'Growth'],
+  },
+];

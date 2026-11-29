@@ -1,6 +1,7 @@
 'use client';
 import { useState, useEffect } from 'react';
 import { Menu, X, Download } from 'lucide-react';
+import Image from 'next/image';
 
 const navLinks = [
   { label: 'Home', href: 'home' },
@@ -54,11 +55,29 @@ export function Navbar() {
       >
         <div className="flex items-center justify-between h-14">
           {/* Logo */}
-          <button onClick={() => scrollTo('home')} className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#00E5FF] to-[#0099BB] flex items-center justify-center font-bold text-black text-sm shadow-lg shadow-cyan-500/30 group-hover:shadow-cyan-500/50 transition-shadow">
-              MA
-            </div>
-            <div className="hidden sm:block text-left">
+          <button onClick={() => scrollTo('home')} className="flex items-center gap-3 group shrink-0">
+            {/* Small screens: emblem mark only */}
+            <Image
+              src="/images/ai-native-mark.png"
+              alt="AI Native"
+              width={306}
+              height={324}
+              className="sm:hidden h-9 w-auto"
+              sizes="36px"
+            />
+            {/* sm and up: full horizontal lockup (emblem + wordmark) */}
+            <Image
+              src="/images/ai-native-logo-horizontal.png"
+              alt="AI Native - Full Stack Product Engineer"
+              width={1787}
+              height={320}
+              className="hidden sm:block h-8 lg:h-7 xl:h-9 w-auto"
+              sizes="(min-width: 1280px) 201px, (min-width: 1024px) 156px, (min-width: 640px) 179px, 179px"
+              priority
+            />
+            {/* Name block: shown on sm-lg and xl+; hidden on the lg band where the
+                full nav row needs the horizontal room for links + CTAs */}
+            <div className="hidden sm:block lg:hidden xl:block text-left">
               <p className="text-white font-semibold text-sm leading-tight" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                 MUBASHIR ABBAS
               </p>
@@ -72,7 +91,7 @@ export function Navbar() {
               <button
                 key={href}
                 onClick={() => scrollTo(href)}
-                className={`px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${
+                className={`px-3 xl:px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${
                   activeSection === href
                     ? 'text-cyan-400 bg-cyan-500/10'
                     : 'text-white/60 hover:text-white hover:bg-white/5'
@@ -94,7 +113,7 @@ export function Navbar() {
             </a>
             <button
               onClick={() => scrollTo('contact')}
-              className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#00E5FF] to-[#00CCEB] text-black font-semibold text-sm hover:shadow-lg hover:shadow-cyan-500/40 transition-all duration-200 hover:scale-105"
+              className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#00E5FF] to-[#00CCEB] text-black font-semibold text-sm whitespace-nowrap hover:shadow-lg hover:shadow-cyan-500/40 transition-all duration-200 hover:scale-105"
             >
               Let&apos;s Connect
             </button>

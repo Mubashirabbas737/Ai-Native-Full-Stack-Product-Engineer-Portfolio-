@@ -75,14 +75,6 @@ export function Navbar() {
               sizes="(min-width: 1280px) 201px, (min-width: 1024px) 156px, (min-width: 640px) 179px, 179px"
               priority
             />
-            {/* Name block: shown on sm-lg and xl+; hidden on the lg band where the
-                full nav row needs the horizontal room for links + CTAs */}
-            <div className="hidden sm:block lg:hidden xl:block text-left">
-              <p className="text-white font-semibold text-sm leading-tight" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                MUBASHIR ABBAS
-              </p>
-              <p className="text-cyan-400/60 text-xs">AI-Native Product Engineer</p>
-            </div>
           </button>
 
           {/* Desktop nav links */}

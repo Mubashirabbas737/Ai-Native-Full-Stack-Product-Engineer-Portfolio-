@@ -15,6 +15,11 @@ export const metadata: Metadata = {
     'Pakistan Developer',
   ],
   authors: [{ name: 'Mubashir Abbas' }],
+  icons: {
+    icon: '/images/ai-native-mark.png',
+    shortcut: '/images/ai-native-mark.png',
+    apple: '/images/ai-native-mark.png',
+  },
   openGraph: {
     title: 'Mubashir Abbas | AI-Native Full-Stack Product Engineer',
     description:

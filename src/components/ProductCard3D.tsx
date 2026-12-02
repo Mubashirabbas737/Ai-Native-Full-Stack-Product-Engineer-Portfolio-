@@ -1,6 +1,6 @@
 'use client';
 import { useRef, useState } from 'react';
-import { MobileDeviceMockup } from './MobileDeviceMockup';
+import { ProductScreenshotGallery } from './ProductScreenshotGallery';
 import { BrowserMockup } from './BrowserMockup';
 import type { Project } from '@/data/projects';
 
@@ -44,7 +44,7 @@ export function ProductCard3D({ project, index, featured = false }: ProductCard3
 
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
     const card = cardRef.current;
-    if (!card) return;
+    if (!card || project.mockupType === 'mobile') return;
     const rect = card.getBoundingClientRect();
     const x = (e.clientX - rect.left) / rect.width - 0.5;
     const y = (e.clientY - rect.top) / rect.height - 0.5;
@@ -100,24 +100,9 @@ export function ProductCard3D({ project, index, featured = false }: ProductCard3
       </div>
 
       {/* Mockup preview */}
-      <div
-        className={`mb-5 flex justify-center transition-transform duration-300 ${hovered ? 'scale-[1.02]' : ''} ${featured ? 'md:flex-row gap-6' : ''}`}
-      >
+      <div className={project.mockupType === 'mobile' ? 'mb-5' : `mb-5 flex justify-center transition-transform duration-300 ${hovered ? 'scale-[1.02]' : ''}`}>
         {project.mockupType === 'mobile' ? (
-          featured ? (
-            <>
-              <MobileDeviceMockup src={project.primaryImage} alt={`${project.name} screenshot`} />
-              {project.images[1] && (
-                <MobileDeviceMockup
-                  src={project.images[1]}
-                  alt={`${project.name} screenshot 2`}
-                  className="hidden md:block opacity-70 scale-95"
-                />
-              )}
-            </>
-          ) : (
-            <MobileDeviceMockup src={project.primaryImage} alt={`${project.name} screenshot`} />
-          )
+          <ProductScreenshotGallery projectId={project.id} projectName={project.name} />
         ) : (
           <BrowserMockup
             src={project.primaryImage}

@@ -12,7 +12,7 @@ const screenshots: Record<string, Screenshot[]> = {
     { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/bankey%20jobs%20country%20pakistan-tUyk2S6hmnYirE29DfWH6ce3Sh8Muj.png', alt: 'Bankey Jobs banking opportunities in Pakistan' },
   ],
   'apna-millionaire-business': [
-    { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/apna%20millionaire%20business%20app%20Favorite%20screen-P6PTWzMC3yKEHI4idGtoj8a9CuO4jD.jpg', alt: 'Apna Millionaire Business favorite business plans' },
+    { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/apna%20millionaire%20business%20app-PRDqZTZkrwWZzB2tUT7CS4LJBe8NN1.png', alt: 'Apna Millionaire Business home and business ideas' },
     { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/apna%20millionaire%20business%20app%20community%20support-njeAaAsA1aIoHc1JO45gjjFT8mQXeT.png', alt: 'Apna Millionaire Business community and support' },
     { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/apna%20millionaire%20business%20app%20subscription%20plan%20buying%20screen-yUUhCAUwSDYxb2QxGNgxVxkV2BDW6I.png', alt: 'Apna Millionaire Business subscription checkout' },
   ],

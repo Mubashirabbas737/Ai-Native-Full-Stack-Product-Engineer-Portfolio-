@@ -22,7 +22,7 @@ export function HeroSection() {
           {/* Status pill */}
           <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-cyan-500/30 bg-cyan-500/10 backdrop-blur-sm mb-8">
             <span className="w-2 h-2 rounded-full bg-[#00E5FF] animate-pulse-cyan" />
-            <span className="text-cyan-300 text-sm font-medium">Founder & CEO at Logicive</span>
+            <span className="text-cyan-300 text-sm font-medium">Employee at Logicive</span>
           </div>
 
           {/* Heading */}
@@ -131,15 +131,6 @@ export function HeroSection() {
               )}
               {/* Bottom overlay */}
               <div className="absolute inset-0 bg-gradient-to-t from-[#001A3D]/50 via-transparent to-transparent pointer-events-none" />
-            </div>
-
-            {/* Floating badge — top left */}
-            <div
-              className="absolute -left-8 top-10 glass-card px-3 py-2.5 rounded-xl backdrop-blur-md bg-[#001A3D]/90 border border-cyan-500/30 shadow-xl animate-float"
-              style={{ zIndex: 10 }}
-            >
-              <p className="text-white text-xs font-semibold">Founder & CEO</p>
-              <p className="text-[#00E5FF] text-xs font-medium">Logicive</p>
             </div>
 
             {/* Floating badge — right */}
